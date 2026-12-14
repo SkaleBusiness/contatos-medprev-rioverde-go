@@ -1,0 +1,6 @@
+{
+  "name": "Medprev Rio Verde — Shopping Rio Verde",
+  "description": "Experiência digital oficial da Medprev Rio Verde (Shopping Rio Verde, GO). Agende consultas e exames com preços acessíveis pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
